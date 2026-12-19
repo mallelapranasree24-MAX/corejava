@@ -1,0 +1,23 @@
+package svpp;
+import java.util.*;
+public class Demo2 {
+
+		
+			public static void main(String[] args) {
+				Map<Integer,String> s=new HashMap<>();
+				s.put(101,"prana");
+				s.put(102,"aswini");
+				s.put(103,"drakshayini");
+				System.out.println(s.get(101));
+				System.out.println(s.containsKey(102));
+				System.out.println(s.containsValue("drakshayini"));
+				System.out.println(s.size());
+				s.remove("prana");
+				System.out.println(s.isEmpty());
+
+		}
+}
+
+
+
+

@@ -1,0 +1,24 @@
+package employee.java;
+
+public class empolyee {
+	class Student{
+		private String name;
+		private int age;
+		Student(String name,int age){
+			this.name=name;
+			this.age=age;
+		}
+		String getName() {
+			return name;
+		}
+		int getAge() {
+			return age;
+		}
+	}
+	public class Demo1{
+		public static void main(String[] args) {
+			Student s=new Student("pranasree",19);
+		}
+	}
+
+}

@@ -1,0 +1,9 @@
+package payment;
+
+class payment {
+	void pay(double amount){
+		
+		
+	}
+
+}

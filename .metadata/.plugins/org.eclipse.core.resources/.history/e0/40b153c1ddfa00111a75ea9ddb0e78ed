@@ -1,0 +1,11 @@
+package svpp;
+
+public class svpp {
+	static void display() {
+		System.out.println("Welcom to methods");
+	}
+	public static void main(String[] args) {
+		display();
+	}
+
+}

@@ -1,3 +1,5 @@
-2026/12/19-14:16:32.616 2904 Reusing MANIFEST C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db/MANIFEST-000001
-2026/12/19-14:16:32.618 2904 Recovering log #3
-2026/12/19-14:16:32.619 2904 Reusing old log C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db/000003.log 
+2026/12/23-15:20:06.796 4910 Recovering log #97
+2026/12/23-15:20:06.796 4910 Level-0 table #99: started
+2026/12/23-15:20:06.797 4910 Level-0 table #99: 0 bytes OK
+2026/12/23-15:20:06.816 4910 Delete type=0 #97
+2026/12/23-15:20:06.817 4910 Delete type=3 #95

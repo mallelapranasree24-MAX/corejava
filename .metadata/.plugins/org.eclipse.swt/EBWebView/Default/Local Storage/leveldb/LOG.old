@@ -1,3 +1,5 @@
-2026/12/19-14:16:32.751 351c Reusing MANIFEST C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb/MANIFEST-000001
-2026/12/19-14:16:32.758 351c Recovering log #3
-2026/12/19-14:16:32.768 351c Reusing old log C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb/000003.log 
+2026/12/23-15:20:06.872 830 Recovering log #71
+2026/12/23-15:20:06.873 830 Level-0 table #73: started
+2026/12/23-15:20:06.874 830 Level-0 table #73: 0 bytes OK
+2026/12/23-15:20:06.921 830 Delete type=0 #71
+2026/12/23-15:20:06.921 830 Delete type=3 #70

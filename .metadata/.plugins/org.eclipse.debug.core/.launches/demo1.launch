@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <launchConfiguration type="org.eclipse.jdt.launching.localJavaApplication">
     <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_PATHS">
-        <listEntry value="/collectionofframe/src/collectionofframe/Demo1.java"/>
+        <listEntry value="/Svpce/src/aiml/Demo1.java"/>
     </listAttribute>
     <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_TYPES">
         <listEntry value="1"/>
     </listAttribute>
-    <stringAttribute key="org.eclipse.debug.core.terminate.timestamp" value="1797668592338"/>
+    <stringAttribute key="org.eclipse.debug.core.terminate.timestamp" value="1798002793556"/>
     <booleanAttribute key="org.eclipse.jdt.launching.ATTR_EXCLUDE_TEST_CODE" value="true"/>
-    <stringAttribute key="org.eclipse.jdt.launching.MAIN_TYPE" value="collectionofframe.Demo1"/>
-    <stringAttribute key="org.eclipse.jdt.launching.MODULE_NAME" value="collectionofframe"/>
-    <stringAttribute key="org.eclipse.jdt.launching.PROJECT_ATTR" value="collectionofframe"/>
+    <stringAttribute key="org.eclipse.jdt.launching.MAIN_TYPE" value="aiml.Demo1"/>
+    <stringAttribute key="org.eclipse.jdt.launching.MODULE_NAME" value="Svpce"/>
+    <stringAttribute key="org.eclipse.jdt.launching.PROJECT_ATTR" value="Svpce"/>
 </launchConfiguration>

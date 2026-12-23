@@ -424,3 +424,337 @@
 2026-12-19 08:46:50.418: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-19 08:46:50.418: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-12-19 08:51:35.624: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 09:02:37.274: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 09:02:37.274: [INFO] Profiles total count: 1
+2026-12-19 09:02:37.274: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T08:46:40.121Z
+2026-12-19 09:02:37.274: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 09:02:37.274: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T08:46:40.121Z
+2026-12-19 09:02:37.274: [INFO] OnDoneLoading sync enabled: 0
+2026-12-19 09:02:37.274: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-19 09:02:37.274: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-19 09:02:37.274: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 09:02:42.140: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 09:13:48.855: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 09:13:48.855: [INFO] Profiles total count: 1
+2026-12-19 09:13:48.855: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T09:02:40.169Z
+2026-12-19 09:13:48.855: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 09:13:48.855: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T09:02:40.169Z
+2026-12-19 09:13:48.855: [INFO] OnDoneLoading sync enabled: 0
+2026-12-19 09:13:48.855: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-19 09:13:48.855: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-19 09:13:48.855: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 09:13:54.248: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 09:15:34.891: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 09:15:34.891: [INFO] Profiles total count: 1
+2026-12-19 09:15:34.891: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T09:13:52.609Z
+2026-12-19 09:15:34.891: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 09:15:34.891: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T09:13:52.609Z
+2026-12-19 09:15:34.891: [INFO] OnDoneLoading sync enabled: 0
+2026-12-19 09:15:34.891: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-19 09:15:34.891: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-19 09:15:34.891: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 04:45:21.661: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 04:45:21.661: [INFO] Profiles total count: 1
+2026-12-21 04:45:21.662: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T10:19:29.965Z
+2026-12-21 04:45:21.662: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 04:45:21.662: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T10:19:29.965Z
+2026-12-21 04:45:21.662: [INFO] OnDoneLoading sync enabled: 0
+2026-12-21 04:45:21.662: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-21 04:45:21.662: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-21 04:45:21.662: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 04:45:21.984: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 04:45:23.101: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 04:45:23.101: [INFO] Profiles total count: 1
+2026-12-21 04:45:23.101: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T10:19:29.965Z
+2026-12-21 04:45:23.101: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 04:45:23.101: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T10:19:29.965Z
+2026-12-21 04:45:23.101: [INFO] OnDoneLoading sync enabled: 0
+2026-12-21 04:45:23.101: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-21 04:45:23.101: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-21 04:45:23.101: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 04:45:31.547: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 04:46:02.562: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 04:46:02.562: [INFO] Profiles total count: 1
+2026-12-21 04:46:02.562: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T10:19:29.965Z
+2026-12-21 04:46:02.562: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 04:46:02.562: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T10:19:29.965Z
+2026-12-21 04:46:02.562: [INFO] OnDoneLoading sync enabled: 0
+2026-12-21 04:46:02.562: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-21 04:46:02.562: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-21 04:46:02.562: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 04:46:08.453: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 05:05:22.713: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 05:05:22.713: [INFO] Profiles total count: 1
+2026-12-21 05:05:22.713: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T10:19:29.965Z
+2026-12-21 05:05:22.713: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 05:05:22.713: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T10:19:29.965Z
+2026-12-21 05:05:22.713: [INFO] OnDoneLoading sync enabled: 0
+2026-12-21 05:05:22.713: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-21 05:05:22.713: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-21 05:05:22.713: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 05:05:40.397: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 05:17:22.737: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 05:17:22.737: [INFO] Profiles total count: 1
+2026-12-21 05:17:22.738: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T10:19:29.965Z
+2026-12-21 05:17:22.738: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 05:17:22.738: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T10:19:29.965Z
+2026-12-21 05:17:22.738: [INFO] OnDoneLoading sync enabled: 0
+2026-12-21 05:17:22.738: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-21 05:17:22.738: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-21 05:17:22.738: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 05:17:29.855: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 05:24:13.714: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 05:24:13.714: [INFO] Profiles total count: 1
+2026-12-21 05:24:13.715: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T10:19:29.965Z
+2026-12-21 05:24:13.715: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 05:24:13.715: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T10:19:29.965Z
+2026-12-21 05:24:13.715: [INFO] OnDoneLoading sync enabled: 0
+2026-12-21 05:24:13.715: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-21 05:24:13.715: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-21 05:24:13.715: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 08:01:29.974: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 08:01:29.974: [INFO] Profiles total count: 1
+2026-12-21 08:01:29.974: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T10:19:29.965Z
+2026-12-21 08:01:29.974: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 08:01:29.974: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T10:19:29.965Z
+2026-12-21 08:01:29.974: [INFO] OnDoneLoading sync enabled: 0
+2026-12-21 08:01:29.974: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-21 08:01:29.974: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-21 08:01:29.974: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 08:01:34.064: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 08:18:01.298: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 08:18:01.298: [INFO] Profiles total count: 1
+2026-12-21 08:18:01.298: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T10:19:29.965Z
+2026-12-21 08:18:01.298: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 08:18:01.298: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T10:19:29.965Z
+2026-12-21 08:18:01.298: [INFO] OnDoneLoading sync enabled: 0
+2026-12-21 08:18:01.298: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-21 08:18:01.298: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-21 08:18:01.298: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 08:18:07.908: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 08:19:16.512: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 08:19:16.512: [INFO] Profiles total count: 1
+2026-12-21 08:19:16.512: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-21T08:18:03.938Z
+2026-12-21 08:19:16.512: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 08:19:16.512: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-21T08:18:03.938Z
+2026-12-21 08:19:16.512: [INFO] OnDoneLoading sync enabled: 0
+2026-12-21 08:19:16.513: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-21 08:19:16.513: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-21 08:19:16.513: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 08:19:28.125: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 08:20:47.888: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 08:20:47.888: [INFO] Profiles total count: 1
+2026-12-21 08:20:47.888: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-21T08:18:03.938Z
+2026-12-21 08:20:47.888: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 08:20:47.888: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-21T08:18:03.938Z
+2026-12-21 08:20:47.888: [INFO] OnDoneLoading sync enabled: 0
+2026-12-21 08:20:47.888: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-21 08:20:47.888: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-21 08:20:47.888: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 08:20:50.766: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 08:37:04.019: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 08:37:04.019: [INFO] Profiles total count: 1
+2026-12-21 08:37:04.019: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-21T08:18:03.938Z
+2026-12-21 08:37:04.019: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 08:37:04.019: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-21T08:18:03.938Z
+2026-12-21 08:37:04.019: [INFO] OnDoneLoading sync enabled: 0
+2026-12-21 08:37:04.019: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-21 08:37:04.019: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-21 08:37:04.019: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 08:37:31.752: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 08:39:44.506: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 08:39:44.506: [INFO] Profiles total count: 1
+2026-12-21 08:39:44.506: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-21T08:18:03.938Z
+2026-12-21 08:39:44.506: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 08:39:44.506: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-21T08:18:03.938Z
+2026-12-21 08:39:44.506: [INFO] OnDoneLoading sync enabled: 0
+2026-12-21 08:39:44.506: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-21 08:39:44.506: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-21 08:39:44.506: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 04:04:55.234: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 04:04:55.234: [INFO] Profiles total count: 1
+2026-12-22 04:04:55.235: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-21T08:18:03.938Z
+2026-12-22 04:04:55.235: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 04:04:55.235: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-21T08:18:03.938Z
+2026-12-22 04:04:55.235: [INFO] OnDoneLoading sync enabled: 0
+2026-12-22 04:04:55.235: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-22 04:04:55.235: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-22 04:04:55.235: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 04:05:07.970: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 04:39:59.403: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 04:39:59.403: [INFO] Profiles total count: 1
+2026-12-22 04:39:59.403: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T04:05:03.267Z
+2026-12-22 04:39:59.403: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 04:39:59.403: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T04:05:03.267Z
+2026-12-22 04:39:59.403: [INFO] OnDoneLoading sync enabled: 0
+2026-12-22 04:39:59.403: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-22 04:39:59.403: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-22 04:39:59.403: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 04:40:04.439: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 04:40:10.160: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 04:40:10.160: [INFO] Profiles total count: 1
+2026-12-22 04:40:10.160: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T04:05:03.267Z
+2026-12-22 04:40:10.160: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 04:40:10.160: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T04:05:03.267Z
+2026-12-22 04:40:10.160: [INFO] OnDoneLoading sync enabled: 0
+2026-12-22 04:40:10.160: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-22 04:40:10.160: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-22 04:40:10.160: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 04:40:16.882: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 05:04:30.342: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 05:04:30.342: [INFO] Profiles total count: 1
+2026-12-22 05:04:30.342: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T04:05:03.267Z
+2026-12-22 05:04:30.342: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 05:04:30.342: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T04:05:03.267Z
+2026-12-22 05:04:30.343: [INFO] OnDoneLoading sync enabled: 0
+2026-12-22 05:04:30.343: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-22 05:04:30.343: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-22 05:04:30.343: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 05:04:52.180: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 05:20:17.846: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 05:20:17.846: [INFO] Profiles total count: 1
+2026-12-22 05:20:17.846: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T04:05:03.267Z
+2026-12-22 05:20:17.846: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 05:20:17.846: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T04:05:03.267Z
+2026-12-22 05:20:17.846: [INFO] OnDoneLoading sync enabled: 0
+2026-12-22 05:20:17.846: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-22 05:20:17.846: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-22 05:20:17.846: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 05:20:20.203: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 05:21:18.465: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 05:21:18.466: [INFO] Profiles total count: 1
+2026-12-22 05:21:18.466: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T04:05:03.267Z
+2026-12-22 05:21:18.466: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 05:21:18.466: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T04:05:03.267Z
+2026-12-22 05:21:18.466: [INFO] OnDoneLoading sync enabled: 0
+2026-12-22 05:21:18.466: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-22 05:21:18.466: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-22 05:21:18.466: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 05:21:25.345: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 05:24:26.527: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 05:24:26.527: [INFO] Profiles total count: 1
+2026-12-22 05:24:26.527: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T04:05:03.267Z
+2026-12-22 05:24:26.527: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 05:24:26.527: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T04:05:03.267Z
+2026-12-22 05:24:26.527: [INFO] OnDoneLoading sync enabled: 0
+2026-12-22 05:24:26.527: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-22 05:24:26.527: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-22 05:24:26.527: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 08:12:39.344: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 08:12:39.344: [INFO] Profiles total count: 1
+2026-12-22 08:12:39.344: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T04:05:03.267Z
+2026-12-22 08:12:39.344: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 08:12:39.344: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T04:05:03.267Z
+2026-12-22 08:12:39.344: [INFO] OnDoneLoading sync enabled: 0
+2026-12-22 08:12:39.344: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-22 08:12:39.344: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-22 08:12:39.344: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 08:12:52.840: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 08:26:10.441: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 08:26:10.441: [INFO] Profiles total count: 1
+2026-12-22 08:26:10.441: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T08:12:48.301Z
+2026-12-22 08:26:10.441: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 08:26:10.441: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T08:12:48.301Z
+2026-12-22 08:26:10.441: [INFO] OnDoneLoading sync enabled: 0
+2026-12-22 08:26:10.441: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-22 08:26:10.441: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-22 08:26:10.441: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 08:29:38.442: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 09:01:03.558: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 09:01:03.558: [INFO] Profiles total count: 1
+2026-12-22 09:01:03.558: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T08:12:48.301Z
+2026-12-22 09:01:03.558: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 09:01:03.558: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T08:12:48.301Z
+2026-12-22 09:01:03.558: [INFO] OnDoneLoading sync enabled: 0
+2026-12-22 09:01:03.558: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-22 09:01:03.558: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-22 09:01:03.558: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 09:01:09.962: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 09:01:42.813: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 09:01:42.813: [INFO] Profiles total count: 1
+2026-12-22 09:01:42.813: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T08:12:48.301Z
+2026-12-22 09:01:42.813: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 09:01:42.813: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T08:12:48.301Z
+2026-12-22 09:01:42.813: [INFO] OnDoneLoading sync enabled: 0
+2026-12-22 09:01:42.813: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-22 09:01:42.813: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-22 09:01:42.813: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 09:01:48.015: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 09:04:21.595: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 09:04:21.595: [INFO] Profiles total count: 1
+2026-12-22 09:04:21.595: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T08:12:48.301Z
+2026-12-22 09:04:21.595: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 09:04:21.595: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T08:12:48.301Z
+2026-12-22 09:04:21.595: [INFO] OnDoneLoading sync enabled: 0
+2026-12-22 09:04:21.595: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-22 09:04:21.595: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-22 09:04:21.595: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 09:04:54.479: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 09:05:56.543: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 09:05:56.543: [INFO] Profiles total count: 1
+2026-12-22 09:05:56.543: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T08:12:48.301Z
+2026-12-22 09:05:56.543: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 09:05:56.543: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T08:12:48.301Z
+2026-12-22 09:05:56.543: [INFO] OnDoneLoading sync enabled: 0
+2026-12-22 09:05:56.543: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-22 09:05:56.543: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-22 09:05:56.543: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 04:40:44.578: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 04:40:44.578: [INFO] Profiles total count: 1
+2026-12-23 04:40:44.578: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T09:17:02.880Z
+2026-12-23 04:40:44.578: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 04:40:44.578: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T09:17:02.880Z
+2026-12-23 04:40:44.578: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 04:40:44.578: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 04:40:44.578: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 04:40:44.578: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 04:40:51.164: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 04:56:15.425: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 04:56:15.425: [INFO] Profiles total count: 1
+2026-12-23 04:56:15.425: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T09:17:02.880Z
+2026-12-23 04:56:15.425: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 04:56:15.425: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T09:17:02.880Z
+2026-12-23 04:56:15.425: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 04:56:15.425: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 04:56:15.425: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 04:56:15.425: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 07:50:58.468: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 07:50:58.468: [INFO] Profiles total count: 1
+2026-12-23 07:50:58.469: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T09:17:02.880Z
+2026-12-23 07:50:58.469: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 07:50:58.469: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T09:17:02.880Z
+2026-12-23 07:50:58.469: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 07:50:58.469: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 07:50:58.469: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 07:50:58.469: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 07:51:06.241: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 07:51:20.169: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 07:51:20.169: [INFO] Profiles total count: 1
+2026-12-23 07:51:20.169: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T09:17:02.880Z
+2026-12-23 07:51:20.169: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 07:51:20.169: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T09:17:02.880Z
+2026-12-23 07:51:20.169: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 07:51:20.169: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 07:51:20.169: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 07:51:20.169: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 09:43:32.618: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 09:50:06.738: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 09:50:06.738: [INFO] Profiles total count: 1
+2026-12-23 09:50:06.738: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T09:17:02.880Z
+2026-12-23 09:50:06.738: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 09:50:06.738: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T09:17:02.880Z
+2026-12-23 09:50:06.738: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 09:50:06.739: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 09:50:06.739: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 09:50:06.739: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 09:50:12.504: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 09:51:07.221: [INFO] CurrentProfilePath: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 09:51:07.221: [INFO] Profiles total count: 1
+2026-12-23 09:51:07.221: [INFO] Profile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T09:17:02.880Z
+2026-12-23 09:51:07.222: [INFO] LastUsedProfileDir: C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 09:51:07.222: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\prana\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T09:17:02.880Z
+2026-12-23 09:51:07.222: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 09:51:07.222: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 09:51:07.222: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 09:51:07.222: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 09:56:51.015: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
